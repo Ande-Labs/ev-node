@@ -4,8 +4,8 @@ go 1.24.1
 
 require (
 	github.com/evstack/ev-node/core v1.0.0-beta.4
-	github.com/filecoin-project/go-jsonrpc v0.9.0
-	github.com/rs/zerolog v1.34.0
+	github.com/filecoin-project/go-jsonrpc v0.10.1
+	github.com/rs/zerolog v1.35.0
 	github.com/stretchr/testify v1.11.1
 )
 
@@ -17,7 +17,7 @@ require (
 	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/ipfs/go-log/v2 v2.0.8 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
-	github.com/mattn/go-colorable v0.1.13 // indirect
+	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	github.com/rogpeppe/go-internal v1.13.1 // indirect
